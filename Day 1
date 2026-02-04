@@ -1,0 +1,55 @@
+What is Data?
+Data is collection of true information from various sectors from lenghth and breadth of the globe.Data conveys information which can be further processed.
+
+Data can be Numerical and cateregorical 
+Numerical data:- Data which is made of numbers ex:- Age,size 
+  ||>>Continous numerical data :- Infinite options ex:- Age, weight, 
+  ||>>Discrete numerical data :- Finite options of data ex:- shoe size,children
+Categorical data:- Data which is made of words ex:- Color,gender
+  ||>>Ordinal categorical data:- Data with hierarchy ex:- Satisfaction level of customer
+  ||>>Nominal categorical data:- Data with no hierarchy ex:- Eye color, Blood type
+
+2nd type of data types:-
+  1. Structured data type
+  2. Semi- structured data type
+  3. Unstructured data type.
+Structured data types:- The data which is highly organised or formatted ex:- databases, spreadsheets
+  characteristics of structured data :- Rows , columns
+                                       Fixed schemas
+                                       Easily searchble
+Semi-structured data types:- These are partially organised ex:- Json,Xml files
+  characteristics of semi-structured data :- Flexible schemas
+                                            Meta data tags
+                                            Irregular structures.
+Unstructured data types:- Unorganised, free from data  ex:- Text documents,Images.
+  characteristics of Unstructured data :- No pre-defined format
+                                          Difficult to search
+                                          Varied context
+What is DATA ANALYSIS? 
+Data analysis is a process of data collection, processing(to clean and organise), analysing(to explore), 
+visualising(to create reports,charts), giving insights(draw conclusions) and making decisions(take actions)
+
+Why Data Analysis?
+As millions of zettabytes of data is being evolved day be day in this world, 
+we need advanced computations capabilities and tools to analyse and improve the business performances, 
+which enables the owners to make effective decisions,to optimize the costs and processess,
+to reduce the fraud and risks along with making oppurtunities through innovation.
+
+Myths of DA
+No need to be a mathematicioan who knmows all math concepts,
+no need of highlevel coding,
+No need of specific degrees to be a D analyst,
+It's not only for tech companies,
+AI & Automation can't fully replace D Analyst.
+
+Different roles in DA
+Data scientists, Data analyst, Business analyst,M L Engineer,
+Financial analyst,Health analyst, Marketing analyst.....
+
+Key skills for a D Analyst
+1. Analytical thinking
+2. Data solving capabilities.
+
+Process of D Analysis
+Understanding data --> Statistics-->Excel-->SQL--> Py for DA-->Tablaue/BI
+-->Big data-->M l --> Story telling.
